@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Unreal Announcer
+## Notes: KillStreak and KillCombo announcer for World of Warcraft: Forever!
+## Author: sfjuocekr
+## Version: 0.0.1
+## SavedVariables: UnrealAnnouncerDB
+
+embeds.xml
+
+UnrealAnnouncer.lua
+UAUI.lua
+Events.lua
